@@ -1,0 +1,106 @@
+# ============================================
+# Python Cache / Build
+# ============================================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual Environments
+venv/
+.env/
+.conda_env/
+.venv/
+
+# Conda environment files that should NOT be committed
+conda-meta/
+
+# ============================================
+# Environment / Secrets
+# ============================================
+.env
+.env.*
+!*.example
+
+# ============================================
+# Logs
+# ============================================
+logs/
+*.log
+
+# ============================================
+# OS / Editor Specific
+# ============================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ============================================
+# RAG / Vector Stores
+# ============================================
+
+# Chroma DB persistence
+vectorstore/
+chroma/
+chroma_db/
+
+# FAISS index files
+faiss_store/
+*.faiss
+*.index
+*.pkl
+
+# Weaviate / Pinecone local metadata (if any)
+weaviate/
+pinecone/
+
+# ============================================
+# Data Files
+# ============================================
+docs/*.pdf
+docs/*.docx
+docs/*.txt
+data/
+datasets/
+
+# Chunked documents or preprocessed splits
+splits/
+processed_docs/
+
+# ============================================
+# Model Artifacts / Downloads
+# ============================================
+models/
+huggingface/
+*.bin
+*.h5
+*.ckpt
+*.pt
+*.pth
+
+# ============================================
+# Streamlit / FastAPI / Cache
+# ============================================
+.streamlit/
+.cache/
+__cache__/
+.cache_dir/
+
+# ============================================
+# Temporary Files
+# ============================================
+*.tmp
+*.temp
+tmp/
+temp/
+*.swp
+*.bak
+*.old
+*.ipynb

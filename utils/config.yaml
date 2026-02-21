@@ -1,0 +1,10 @@
+llm_provider: groq
+embedding_model: BAAI/bge-m3
+
+model:
+  groq:
+    name: llama-3.1-8b-instant
+
+rag:
+  chunk_size: 1000
+  chunk_overlap: 200
